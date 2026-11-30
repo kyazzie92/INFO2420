@@ -82,12 +82,11 @@ nav a:hover {
 /* ========== SECTION ========== */
 section {
     width: 900px;
-    background-image: url('Images/backimage.jpg');  /* or 2colback.jpg */
+    background-image: url('Images/backimage.jpg');
     background-repeat: repeat-y;
-    background-color: #f5e8d3;          /* fallback */
+    background-color: #f5e8d3;   /* fallback color */
     overflow: hidden;
 }
-
 /* ========== ARTICLE (~800px) ========== */
 article {
     width: 800px;
